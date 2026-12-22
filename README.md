@@ -225,10 +225,11 @@ Configure a custom domain
 
 ![Amplify deployment successful](<screenshots/AI recipe amplify deployment successfull.png>)
 
-
-![AI recipe test result](<screenshots/AI recipe test result.png>)
+![alt text](<screenshots/AI Recipe generator.png>)
 
 ![Generated AI recipe](<screenshots/Generative AI Receipe.png>)
+
+![AI recipe test result](<screenshots/AI recipe test result.png>)
 
 ![AI recipe generator application](<screenshots/Generative AI recipe generator.png>)
 
