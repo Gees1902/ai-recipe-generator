@@ -252,8 +252,8 @@ Gloria Page
 
 Cloud Security, Cybersecurity, AWS Cloud Engineering, AI, and GRC
 
-GitHub: Gees1902
-Website: https://gloriapage.com/ BigTechGirls.com
+GitHub: https://www.linkedin.com/in/gloriapage-cloudsec/
+Website: https://gloriapage.com/ 
 
 
 Disclaimer
