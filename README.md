@@ -205,8 +205,11 @@ Add recipe history
 Add request throttling and usage quotas
 Add CloudWatch monitoring and alarms
 Configure a custom domain
+Configure a custom domain
+```
 
 ## Implementation Proof & Screenshots
+
 
 ### Amazon Bedrock Use Case Setup
 ![AI recipe use case details](<screenshots/AI recipe use case details for anthropic and Claude .png>)
