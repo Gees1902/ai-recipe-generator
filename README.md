@@ -2,6 +2,9 @@
 
 A full-stack serverless generative AI application that creates recipes from ingredients supplied by the user. The application uses React for the frontend and AWS Amplify Gen 2, AWS AppSync, Amazon Cognito, and Amazon Bedrock for the cloud backend.
 
+## 1. The Architecture
+![alt text](screenshots/ai-recipe-deployment.png)
+
 ## Live Application
 
 [Launch the AI Recipe Generator](https://main.dv8rdp4oqrd6c.amplifyapp.com)
