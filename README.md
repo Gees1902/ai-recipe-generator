@@ -218,11 +218,14 @@ Configure a custom domain
 ![AI recipe branch setup](<screenshots/AI recipe branch set up.png>)
 
 ### Application Deployment
+
 ![AI recipe deployment](screenshots/ai-recipe-deployment.png)
+
+### Application Testing and Results
 
 ![Amplify deployment successful](<screenshots/AI recipe amplify deployment successfull.png>)
 
-### Application Testing and Results
+
 ![AI recipe test result](<screenshots/AI recipe test result.png>)
 
 ![Generated AI recipe](<screenshots/Generative AI Receipe.png>)
