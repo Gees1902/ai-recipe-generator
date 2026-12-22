@@ -18,9 +18,9 @@ chicken, cheese, bread
 
 The application sends the ingredients through an AWS AppSync GraphQL query to Amazon Bedrock. Amazon Nova Lite processes the request and returns a generated recipe to the React interface.
 
-## Architecture Design
+## App Design
 
-![AI Recipe Architecture](screenshots/ai-recipe-architecture.png)
+
 
 
 
@@ -206,7 +206,19 @@ Add request throttling and usage quotas
 Add CloudWatch monitoring and alarms
 Configure a custom domain
 
+## Implementation Proof & Screenshoots
 
+screenshots/AI recipe use case details for anthropic and Claude .png
+* Branch setup
+screenshots/AI recipe branch set up.png
+screenshots/AI recipe use case details for anthropic and Claude .png
+
+* Application created and tested
+screenshots/ai-recipe-deployment.png
+screenshots/AI recipe amplify deployment successfull.png
+screenshots/AI recipe test result.png
+screenshots/Generative AI Receipe.png
+screenshots/Generative AI recipe generator.png
 What I Learned
 
 This project provided hands-on experience with:
