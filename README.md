@@ -206,20 +206,27 @@ Add request throttling and usage quotas
 Add CloudWatch monitoring and alarms
 Configure a custom domain
 
-## Implementation Proof & Screenshoots
+## Implementation Proof & Screenshots
 
-screenshots/AI recipe use case details for anthropic and Claude .png
-* Branch setup
-screenshots/AI recipe branch set up.png
-screenshots/AI recipe use case details for anthropic and Claude .png
+### Amazon Bedrock Use Case Setup
+![AI recipe use case details](<screenshots/AI recipe use case details for anthropic and Claude .png>)
 
-* Application created and tested
-screenshots/ai-recipe-deployment.png
-screenshots/AI recipe amplify deployment successfull.png
-screenshots/AI recipe test result.png
-screenshots/Generative AI Receipe.png
-screenshots/Generative AI recipe generator.png
-What I Learned
+### Branch Setup
+![AI recipe branch setup](<screenshots/AI recipe branch set up.png>)
+
+### Application Deployment
+![AI recipe deployment](screenshots/ai-recipe-deployment.png)
+
+![Amplify deployment successful](<screenshots/AI recipe amplify deployment successfull.png>)
+
+### Application Testing and Results
+![AI recipe test result](<screenshots/AI recipe test result.png>)
+
+![Generated AI recipe](<screenshots/Generative AI Receipe.png>)
+
+![AI recipe generator application](<screenshots/Generative AI recipe generator.png>)
+
+## What I Learned
 
 This project provided hands-on experience with:
 
